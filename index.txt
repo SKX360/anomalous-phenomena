@@ -1,0 +1,59 @@
+generate-index-file.bat
+index.txt
+Screenshot 2026-12-15 173627.png
+Screenshot 2026-12-15 173850.png
+threadsdownloader.com_de3d30.mp4
+.git\COMMIT_EDITMSG
+.git\config
+.git\description
+.git\HEAD
+.git\index
+.git\hooks\applypatch-msg.sample
+.git\hooks\commit-msg.sample
+.git\hooks\fsmonitor-watchman.sample
+.git\hooks\post-update.sample
+.git\hooks\pre-applypatch.sample
+.git\hooks\pre-commit.sample
+.git\hooks\pre-merge-commit.sample
+.git\hooks\pre-push.sample
+.git\hooks\pre-rebase.sample
+.git\hooks\pre-receive.sample
+.git\hooks\prepare-commit-msg.sample
+.git\hooks\push-to-checkout.sample
+.git\hooks\sendemail-validate.sample
+.git\hooks\update.sample
+.git\info\exclude
+.git\logs\HEAD
+.git\logs\refs\heads\main
+.git\logs\refs\remotes\origin\main
+.git\objects\06\990abd54cdfa86d73daa1b2bb8ec212903a63a
+.git\objects\37\3109de87f7603fd2e591358b887e95b4554006
+.git\objects\47\45b3d344b0293759a375c0e661e0ca0ef16316
+.git\objects\62\f147cfbdc2e0ee9c7bf4f20e6f5926c04f08fe
+.git\objects\63\c0fa99750a3badfa2b8741750cdf7b50e69f83
+.git\objects\72\b0b2f1f05a57546dbb75fa81b53b8900adcee7
+.git\objects\77\19e0a0022eeb06b808c8e0098bbc7134d9937d
+.git\objects\83\ab0a49a0e48b2cda32286874578ea91b9d2420
+.git\objects\85\96660850467972de4b74da2582ae839be95b72
+.git\objects\94\b3b0505e4b830a03327ad1004fd8e936e014ae
+.git\objects\9c\16c6a63fdac2c57ee4ccbcd2e3cc4587d36c14
+.git\objects\9e\c067ff81296880471d830d15a9162cc0eb949c
+.git\objects\a5\d59cf1f772618f6f0f914f332e814ea703c6a0
+.git\objects\e6\598fd3e3e9b6a2416608aaee0ce6746fb20d63
+.git\objects\e7\256c58d6936278351cc479452cc987fe572a1c
+.git\objects\e9\f1be6e6ac43e23ebd25a49b419a8d7cf625e4a
+.git\objects\f1\f91dd8bbafd6d5dd923188a3f12c38731896f6
+.git\objects\f2\c5fb0073cb3100636b6b057f39ef4ad713b87a
+.git\refs\heads\main
+.git\refs\remotes\origin\main
+paris\001.png
+paris\002.png
+paris\003.png
+paris\004.png
+paris\005.png
+paris\006.png
+ufos\Screenshot 2026-12-14 171341 - Screenshot on Threads - UFO - Edited.png
+ufos\Screenshot 2026-12-14 171341 - Screenshot on Threads - UFO.png
+ufos\Screenshot 2026-12-14 172944.png
+ufos\Screenshot 2026-12-14 222030.png
+ufos\Screenshot 2026-12-15 030033.png
