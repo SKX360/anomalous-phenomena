@@ -1,4 +1,6 @@
 generate-index-file.bat
+index.html
+index.tex
 index.txt
 Screenshot 2026-12-15 173627.png
 Screenshot 2026-12-15 173850.png
@@ -27,31 +29,43 @@ threadsdownloader.com_de3d30.mp4
 .git\logs\refs\heads\main
 .git\logs\refs\remotes\origin\main
 .git\objects\06\990abd54cdfa86d73daa1b2bb8ec212903a63a
+.git\objects\0b\3c841aead0c696f20f18bf56deae0d1d552f71
 .git\objects\37\3109de87f7603fd2e591358b887e95b4554006
 .git\objects\47\45b3d344b0293759a375c0e661e0ca0ef16316
+.git\objects\48\b340790c8704b47e79dd06ea0f5c10308c80ec
+.git\objects\55\1f36544b20a7e5ce7e68b51402371f9c2794b8
 .git\objects\62\f147cfbdc2e0ee9c7bf4f20e6f5926c04f08fe
 .git\objects\63\c0fa99750a3badfa2b8741750cdf7b50e69f83
 .git\objects\72\b0b2f1f05a57546dbb75fa81b53b8900adcee7
 .git\objects\77\19e0a0022eeb06b808c8e0098bbc7134d9937d
+.git\objects\78\9a3856a23d2c7d4022eadcf57a9d2629b633f3
+.git\objects\7b\1fa682e97b7023f909b74685147e6f90dfc31f
 .git\objects\83\ab0a49a0e48b2cda32286874578ea91b9d2420
 .git\objects\85\96660850467972de4b74da2582ae839be95b72
+.git\objects\87\c8024cadaca06de53a957445bd0a38d8694d26
 .git\objects\94\b3b0505e4b830a03327ad1004fd8e936e014ae
 .git\objects\9c\16c6a63fdac2c57ee4ccbcd2e3cc4587d36c14
 .git\objects\9e\c067ff81296880471d830d15a9162cc0eb949c
 .git\objects\a5\d59cf1f772618f6f0f914f332e814ea703c6a0
+.git\objects\b7\11544d78ea52d237f097f6826cad14da71e93f
+.git\objects\d0\30d1ee172320c696ecd549487e17889897a47d
+.git\objects\d3\307275018933649796845692b98fedd057d96e
 .git\objects\e6\598fd3e3e9b6a2416608aaee0ce6746fb20d63
+.git\objects\e6\9de29bb2d1d6434b8b29ae775ad8c2e48c5391
 .git\objects\e7\256c58d6936278351cc479452cc987fe572a1c
 .git\objects\e9\f1be6e6ac43e23ebd25a49b419a8d7cf625e4a
 .git\objects\f1\f91dd8bbafd6d5dd923188a3f12c38731896f6
 .git\objects\f2\c5fb0073cb3100636b6b057f39ef4ad713b87a
+.git\objects\f6\d817b27537b305ee5dbe61b5dfd76bae32cc91
+.git\objects\fa\db1c94438894c0aae3ddb279d0fb8c69a7eb05
 .git\refs\heads\main
 .git\refs\remotes\origin\main
-paris\001.png
-paris\002.png
-paris\003.png
-paris\004.png
-paris\005.png
-paris\006.png
+dog-fight\001.png
+dog-fight\002.png
+dog-fight\003.png
+dog-fight\004.png
+dog-fight\005.png
+dog-fight\006.png
 ufos\Screenshot 2026-12-14 171341 - Screenshot on Threads - UFO - Edited.png
 ufos\Screenshot 2026-12-14 171341 - Screenshot on Threads - UFO.png
 ufos\Screenshot 2026-12-14 172944.png
