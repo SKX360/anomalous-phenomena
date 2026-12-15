@@ -4,7 +4,6 @@ index.tex
 index.txt
 Screenshot 2026-12-15 173627.png
 Screenshot 2026-12-15 173850.png
-threadsdownloader.com_de3d30.mp4
 .git\COMMIT_EDITMSG
 .git\config
 .git\description
@@ -30,9 +29,12 @@ threadsdownloader.com_de3d30.mp4
 .git\logs\refs\remotes\origin\main
 .git\objects\06\990abd54cdfa86d73daa1b2bb8ec212903a63a
 .git\objects\0b\3c841aead0c696f20f18bf56deae0d1d552f71
+.git\objects\16\276cb16e5e3a12f2187959a72f4353970a27f9
+.git\objects\31\981b92a77ec9ab100aecf5ee105e180af96650
 .git\objects\37\3109de87f7603fd2e591358b887e95b4554006
 .git\objects\47\45b3d344b0293759a375c0e661e0ca0ef16316
 .git\objects\48\b340790c8704b47e79dd06ea0f5c10308c80ec
+.git\objects\48\dfa0714ae22d83e8dc2d622f7f9442e0e7a14f
 .git\objects\55\1f36544b20a7e5ce7e68b51402371f9c2794b8
 .git\objects\62\f147cfbdc2e0ee9c7bf4f20e6f5926c04f08fe
 .git\objects\63\c0fa99750a3badfa2b8741750cdf7b50e69f83
@@ -48,6 +50,7 @@ threadsdownloader.com_de3d30.mp4
 .git\objects\9e\c067ff81296880471d830d15a9162cc0eb949c
 .git\objects\a5\d59cf1f772618f6f0f914f332e814ea703c6a0
 .git\objects\b7\11544d78ea52d237f097f6826cad14da71e93f
+.git\objects\c8\a8005b2cfce25c9b135c776712e0a8d3af175c
 .git\objects\d0\30d1ee172320c696ecd549487e17889897a47d
 .git\objects\d3\307275018933649796845692b98fedd057d96e
 .git\objects\e6\598fd3e3e9b6a2416608aaee0ce6746fb20d63
@@ -66,6 +69,7 @@ dog-fight\003.png
 dog-fight\004.png
 dog-fight\005.png
 dog-fight\006.png
+dog-fight\dog-fight.mp4
 ufos\Screenshot 2026-12-14 171341 - Screenshot on Threads - UFO - Edited.png
 ufos\Screenshot 2026-12-14 171341 - Screenshot on Threads - UFO.png
 ufos\Screenshot 2026-12-14 172944.png
